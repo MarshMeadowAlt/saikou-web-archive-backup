@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/saikou-web-archive](https://github.com/MarshMeadow/saikou-web-archive)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Saikou Web Archive
 
 An archive of the website for Saikou!
